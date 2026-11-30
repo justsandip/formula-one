@@ -11,7 +11,7 @@ dependencies:
   api_client:
     path: packages/api_client
   bloc: ^9.2.1
-  bloc_concurrency: ^0.3.0
+  bloc_concurrency: ^0.3.1
   drift_flutter: ^0.3.1
   equatable: ^3.0.0
   flutter:
